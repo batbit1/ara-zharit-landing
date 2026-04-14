@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ара жарит — шашлык с мангала с доставкой</title>
+  <meta name="description" content="Сочный шашлык с мангала. Доставка за 30–60 минут. Закажите онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="fire-glow" aria-hidden="true"></div>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top">Ара <span>жарит</span></a>
+      <nav class="nav" id="nav">
+        <a href="#hits">Хиты</a>
+        <a href="#why">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--sm" href="tel:+78001234567">8 (800) 123-45-67</a>
+        <a class="btn btn--primary btn--sm" href="#order">Заказать</a>
+        <button type="button" class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          src="assets/video/ara-hero-fixed.mp4"
+        ></video>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__grill" aria-hidden="true">
+        <div class="hero__embers"></div>
+        <div class="hero__flames"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__badge">Мангал • дым • вкус</p>
+          <h1 class="hero__title">Сочный шашлык с мангала с доставкой за <span class="text-accent">30–60 минут</span></h1>
+          <p class="hero__lead">Маринуем по-домашнему, жарим на углях и везём горячим — как только сняли с шампура.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--xl" href="#order">Заказать</a>
+            <a class="btn btn--outline btn--xl" href="#menu">Меню</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>4.9</strong> рейтинг</li>
+            <li><strong>30–60</strong> мин доставка</li>
+            <li><strong>от 990 ₽</strong> заказ</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--hits" id="hits">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Хиты продаж</h2>
+          <p class="section__subtitle">То, что заказывают чаще всего — проверено углями и аппетитом.</p>
+        </header>
+        <div class="grid grid--hits">
+          <article class="card card--dish reveal">
+            <div class="card__visual card__visual--1">
+              <span class="card__tag">Топ</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Люля из баранины</h3>
+              <p class="card__text">Сочный фарш на шпажке, лук, специи — классика мангала.</p>
+              <div class="card__footer">
+                <span class="card__price">от 420 ₽</span>
+                <a class="btn btn--primary" href="#order">Заказать</a>
+              </div>
+            </div>
+          </article>
+          <article class="card card--dish reveal">
+            <div class="card__visual card__visual--2">
+              <span class="card__tag">Хит</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Куриные крылья BBQ</h3>
+              <p class="card__text">Хрустящая корочка, дымный соус, идеально к пиву и компании.</p>
+              <div class="card__footer">
+                <span class="card__price">от 380 ₽</span>
+                <a class="btn btn--primary" href="#order">Заказать</a>
+              </div>
+            </div>
+          </article>
+          <article class="card card--dish reveal">
+            <div class="card__visual card__visual--3">
+              <span class="card__tag">Новинка</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Свиная шейка</h3>
+              <p class="card__text">Нежные куски с золотистой корочкой и ароматом дыма.</p>
+              <div class="card__footer">
+                <span class="card__price">от 450 ₽</span>
+                <a class="btn btn--primary" href="#order">Заказать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--why" id="why">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Почему выбирают нас</h2>
+          <p class="section__subtitle">Не просто доставка — мангал на колёсах с характером.</p>
+        </header>
+        <div class="grid grid--why">
+          <div class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">🔥</div>
+            <h3 class="feature__title">Жарим на углях</h3>
+            <p class="feature__text">Никакой микроволновки: только мангал, угли и правильная прожарка.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">⏱</div>
+            <h3 class="feature__title">Быстро</h3>
+            <p class="feature__text">Среднее время доставки 30–60 минут по городу — без «завтра».</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">🧂</div>
+            <h3 class="feature__title">Свои маринады</h3>
+            <p class="feature__text">Рецепты как у бабушки, но с контролем качества на кухне.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">📦</div>
+            <h3 class="feature__title">Горячая упаковка</h3>
+            <p class="feature__text">Термокороба и фольга — чтобы сок не остался в машине.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--menu" id="menu">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Меню</h2>
+          <p class="section__subtitle">Выберите категорию — всё готовим под заказ.</p>
+        </header>
+        <div class="menu-tabs" role="tablist" aria-label="Категории меню">
+          <button type="button" class="menu-tabs__btn is-active" role="tab" aria-selected="true" data-tab="meat">Мясо</button>
+          <button type="button" class="menu-tabs__btn" role="tab" aria-selected="false" data-tab="bird">Птица</button>
+          <button type="button" class="menu-tabs__btn" role="tab" aria-selected="false" data-tab="sides">Гарниры</button>
+          <button type="button" class="menu-tabs__btn" role="tab" aria-selected="false" data-tab="sauces">Соусы</button>
+        </div>
+        <div class="menu-panels">
+          <div class="menu-panel is-active" id="panel-meat" role="tabpanel" data-panel="meat">
+            <ul class="menu-list">
+              <li><span class="menu-list__name">Шашлык из свинины (корейка)</span><span class="menu-list__dots"></span><span class="menu-list__price">450 ₽</span></li>
+              <li><span class="menu-list__name">Баранина куском</span><span class="menu-list__dots"></span><span class="menu-list__price">520 ₽</span></li>
+              <li><span class="menu-list__name">Люля-кебаб смешанный</span><span class="menu-list__dots"></span><span class="menu-list__price">420 ₽</span></li>
+              <li><span class="menu-list__name">Говядина вырезка</span><span class="menu-list__dots"></span><span class="menu-list__price">580 ₽</span></li>
+            </ul>
+          </div>
+          <div class="menu-panel" id="panel-bird" role="tabpanel" hidden data-panel="bird">
+            <ul class="menu-list">
+              <li><span class="menu-list__name">Куриное филе</span><span class="menu-list__dots"></span><span class="menu-list__price">360 ₽</span></li>
+              <li><span class="menu-list__name">Крылья куриные (6 шт.)</span><span class="menu-list__dots"></span><span class="menu-list__price">380 ₽</span></li>
+              <li><span class="menu-list__name">Индейка с розмарином</span><span class="menu-list__dots"></span><span class="menu-list__price">410 ₽</span></li>
+            </ul>
+          </div>
+          <div class="menu-panel" id="panel-sides" role="tabpanel" hidden data-panel="sides">
+            <ul class="menu-list">
+              <li><span class="menu-list__name">Овощи гриль</span><span class="menu-list__dots"></span><span class="menu-list__price">290 ₽</span></li>
+              <li><span class="menu-list__name">Картофель по-деревенски</span><span class="menu-list__dots"></span><span class="menu-list__price">180 ₽</span></li>
+              <li><span class="menu-list__name">Лаваш тёплый</span><span class="menu-list__dots"></span><span class="menu-list__price">90 ₽</span></li>
+            </ul>
+          </div>
+          <div class="menu-panel" id="panel-sauces" role="tabpanel" hidden data-panel="sauces">
+            <ul class="menu-list">
+              <li><span class="menu-list__name">Ткемали домашний</span><span class="menu-list__dots"></span><span class="menu-list__price">80 ₽</span></li>
+              <li><span class="menu-list__name">Сацебели</span><span class="menu-list__dots"></span><span class="menu-list__price">80 ₽</span></li>
+              <li><span class="menu-list__name">Чесночный</span><span class="menu-list__dots"></span><span class="menu-list__price">70 ₽</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="section__cta">
+          <a class="btn btn--primary btn--lg" href="#order">Заказать из меню</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" id="offer">
+      <div class="container offer__inner">
+        <div class="offer__fire" aria-hidden="true"></div>
+        <div class="offer__content reveal">
+          <p class="offer__label">Горячее предложение</p>
+          <h2 class="offer__title">−15% на первый заказ</h2>
+          <p class="offer__text">Промокод <strong class="text-accent">ARA15</strong> при заказе от 1 500 ₽. Действует до конца месяца.</p>
+          <a class="btn btn--primary btn--xl" href="#order">Забрать скидку</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--reviews" id="reviews">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Отзывы</h2>
+          <p class="section__subtitle">Честные слова тех, кто уже пахнул дымом через окно курьера.</p>
+        </header>
+        <div class="grid grid--reviews">
+          <blockquote class="review reveal">
+            <div class="review__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review__text">«Привезли горячим, мясо не жёсткое — редкость для доставки. Люля — огонь.»</p>
+            <footer class="review__author">— Марина, заказ №1842</footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <div class="review__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review__text">«Крылья с BBQ — как с дачи. Упаковка аккуратная, курьер вежливый.»</p>
+            <footer class="review__author">— Денис</footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <div class="review__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review__text">«Заказываем компанией по пятницам. Всегда вовремя и без сюрпризов в вкусе.»</p>
+            <footer class="review__author">— Команда офиса на Северной</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--delivery" id="delivery">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Доставка и условия</h2>
+          <p class="section__subtitle">Прозрачно и без мелкого шрифта.</p>
+        </header>
+        <div class="delivery-grid">
+          <div class="delivery-card reveal">
+            <h3>Зона и время</h3>
+            <p>Доставляем по городу и ближайшему пригороду ежедневно с 11:00 до 23:00.</p>
+          </div>
+          <div class="delivery-card reveal">
+            <h3>Минимальный заказ</h3>
+            <p>От 990 ₽ — чтобы курьер не ехал за одним лавашом (мы тоже любим лаваш, но так справедливее).</p>
+          </div>
+          <div class="delivery-card reveal">
+            <h3>Стоимость доставки</h3>
+            <p>Бесплатно от 2 500 ₽. Иначе — 199 ₽ в пределах зоны на карте в приложении.</p>
+          </div>
+          <div class="delivery-card reveal">
+            <h3>Оплата</h3>
+            <p>Картой онлайн или курьеру. Чек на e-mail — по запросу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contacts" id="contacts">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contacts__info reveal">
+            <h2 class="section__title section__title--left">Контакты</h2>
+            <p class="contacts__lead">Звоните, пишите — разожжём мангал под ваш заказ.</p>
+            <ul class="contacts__list">
+              <li><a href="tel:+78001234567">8 (800) 123-45-67</a> <span>бесплатно по РФ</span></li>
+              <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a> <span>быстрый чат</span></li>
+              <li><span>г. Москва, ул. Примерная, 1</span> <span>самовывоз 15 мин</span></li>
+            </ul>
+          </div>
+          <div class="contacts__cta reveal" id="order">
+            <div class="cta-card">
+              <div class="cta-card__grill" aria-hidden="true"></div>
+              <h3 class="cta-card__title">Готовы к шашлыку?</h3>
+              <p class="cta-card__text">Оставьте заявку — перезвоним за 5 минут и подтвердим время.</p>
+              <form class="cta-form" id="cta-form">
+                <label class="sr-only" for="phone">Телефон</label>
+                <input class="cta-form__input" type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+                <button type="submit" class="btn btn--primary btn--xl btn--block">Заказать звонок</button>
+              </form>
+              <p class="cta-card__note" id="form-note" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">© Ара жарит, 2026</p>
+      <a class="btn btn--primary btn--lg" href="#order">Заказать</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
